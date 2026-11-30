@@ -190,14 +190,24 @@ Thanks also to the preservation, reverse-engineering and recompilation communiti
 
 ## Roadmap
 
-- [x] Boot and run the original PC game natively on Linux.
-- [x] Establish a native Windows game target.
-- [x] Integrate hardware-accelerated rendering, legacy audio and localized video playback in developer builds.
-- [x] Implement regional import, expanded display settings and autosave in developer builds.
-- [ ] Complete clean-clone source regeneration and reproducible builds on both platforms.
-- [ ] Document local PS2 movie regeneration and validate the input hashes.
-- [ ] Broaden cross-platform gameplay, save, input, display and language-switch regression testing.
-- [ ] Complete source provenance and third-party license review before distributable releases.
+### Completed
+
+- [x] Native Linux support
+- [x] Native Windows support
+- [x] Hardware-accelerated OpenGL rendering
+- [x] Modern resolution and fullscreen support
+- [x] Native controller support
+- [x] Support for 14 languages
+- [x] Restored PS2 cutscenes
+- [x] Autosave system
+- [x] Cross-platform game builder
+
+### Future plans
+
+- [ ] RetroAchievements integration
+- [ ] Improved performance and compatibility
+- [ ] Port to every device imaginable
+- [ ] Achieve worldwide duck domination
 
 ## Reporting issues
 
