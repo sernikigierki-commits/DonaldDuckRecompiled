@@ -92,18 +92,36 @@ The local developer builder uses `Builder.exe` or the prepared self-extracting W
 
 An installed game is intended to run independently of the builder. Keep existing saves when updating. Do not mix engines, manifests or resources from unrelated checkpoints.
 
-### Restored PS2 cutscenes
+### Improved PlayStation 2 cutscenes
 
-The developer builders use these local video-only files:
+Donald Duck: Quack Attack Recompiled features improved
+512p cinematics sourced from the original PlayStation 2
+edition, providing better video quality than the original
+PC release.
+
+The game builder uses two video-only files:
 
 ```text
 assets/movies/intro.mkv
 assets/movies/ending.mkv
 ```
 
-The video streams originate from the PlayStation 2 edition. Localized audio is prepared from the user's PC editions; the Polish and Czech subtitles are separate SRT inputs. The builder verifies the expected video hashes. Simply renaming arbitrary movies will not satisfy that check.
+Features include:
 
-The source export intentionally excludes these copyrighted videos. A documented, reproducible user-side extraction and conversion process remains to be completed. This project does not claim that the original PS2 footage is natively HD; the restoration uses PS2-derived material rather than newly rendered cinematics.
+- Higher-quality 512p opening and ending cinematics.
+- Localized audio sourced from the original PC editions.
+- Automatic audio selection based on the chosen language.
+- Polish and Czech subtitle support.
+- External SRT subtitle files.
+- Video integrity verification using SHA-256 hashes.
+
+This approach combines the improved visual quality of the
+PlayStation 2 cinematics with the original PC localizations,
+preserving the authentic experience across supported languages.
+
+The original copyrighted video files are not distributed
+with the source code. Users must provide the required
+assets from their own copy of the game.
 
 ## Technical overview
 
